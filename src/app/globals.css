@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* Tema padrão: Off-White suave com alto contraste escuro + Esmeralda */
+:root {
+  --background: #f2f1ec;
+  --surface: #f9f8f4;
+  --surface-2: #e8e6df;
+  --border: #d6d3ca;
+  --foreground: #141618;
+  --muted: #454b52;
+  --accent: #047857;
+  --accent-foreground: #f9f8f4;
+}
+
+/* Tema escuro ("Dark Slate & Esmeralda") */
+html.dark {
+  --background: #0b0f14;
+  --surface: #121821;
+  --surface-2: #1a2230;
+  --border: #243044;
+  --foreground: #e5e7eb;
+  --muted: #94a3b8;
+  --accent: #10b981;
+  --accent-foreground: #0b0f14;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
+  --font-serif: var(--font-instrument-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* compensa o header sticky nas ancoras */
+  color-scheme: light;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
