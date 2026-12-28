@@ -36,6 +36,18 @@ export const projectsByLang: Record<Locale, Project[]> = {
       featured: true,
     },
     {
+      slug: "gerenciador-pf-template",
+      title: "Offline-First Personal Finance Template",
+      summary:
+        "Local-only Flask, Waitress, and SQLite finance manager template with external vault isolation, PBKDF2-HMAC-SHA256 authentication, CSRF/rate-limit protection, SHA-256 deduplicated OFX/CSV importer, and an audited summary API for AI agents.",
+      role: "Architecture & Full-Stack Development",
+      year: "2026",
+      stack: ["Python", "Flask", "SQLite", "Waitress", "Security"],
+      repoUrl: "https://github.com/viniciusfmariano/gerenciador-pf-template",
+      status: "concluido",
+      featured: true,
+    },
+    {
       slug: "glpi-guarucoop",
       title: "Corporate GLPI System — Guarucoop",
       summary:
@@ -56,6 +68,18 @@ export const projectsByLang: Record<Locale, Project[]> = {
       year: "2026",
       stack: ["Python", "SQL", "Automação", "Agentes de IA"],
       status: "em-andamento",
+      featured: true,
+    },
+    {
+      slug: "gerenciador-pf-template",
+      title: "Template de Gerenciador Financeiro Offline-First",
+      summary:
+        "Aplicação web local em Flask, Waitress e SQLite com cofre externo isolado, autenticação PBKDF2-HMAC-SHA256, proteção CSRF/rate-limit, importador OFX/CSV com deduplicação SHA-256 e endpoint auditado de resumo para agentes de IA.",
+      role: "Arquitetura e desenvolvimento full-stack",
+      year: "2026",
+      stack: ["Python", "Flask", "SQLite", "Waitress", "Segurança"],
+      repoUrl: "https://github.com/viniciusfmariano/gerenciador-pf-template",
+      status: "concluido",
       featured: true,
     },
     {
