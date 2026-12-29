@@ -89,12 +89,12 @@ export const profile = {
     en: {
       headline:
         "AI & Full-Stack Engineer | Python, TypeScript, Next.js, Flask & SQL | Agentic AI (CLI/Copilot), AppSec (RBAC) & Cloud (GDPR/LGPD)",
-      location: "São Paulo, Brazil (UTC−3 · Remote US/EU/BR)",
+      location: "Remote",
       shortBio:
         "AI & Full-Stack Engineer building secure web apps (TypeScript, Next.js, Flask, PostgreSQL/SQLite), CLI-driven AI agent workflows (Copilot), computer vision pipelines, and AppSec/RBAC architectures (GDPR & LGPD).",
       about: [
         "I work at the intersection of full-stack software engineering, applied AI (agentic CLI workflows), application security, and infrastructure. I build modular web apps and REST APIs with TypeScript, React 19, Next.js, Python, Flask, PostgreSQL, and SQLite — engineered for privacy, auditability, and security by default.",
-        "My background in corporate IT operations and cybersecurity — MSP, Microsoft 365, Windows Server, Linux, Active Directory, Zabbix/Grafana, NOC/SOC, and Disaster Recovery — gives me a production mindset across the entire stack. Based in São Paulo (UTC−3) with 4–6h direct overlap for US and European teams.",
+        "My background in corporate IT operations and cybersecurity — MSP, Microsoft 365, Windows Server, Linux, Active Directory, Zabbix/Grafana, NOC/SOC, and Disaster Recovery — gives me a production mindset across the entire stack.",
       ],
       studies: [],
       stack: {
@@ -187,10 +187,10 @@ export const profile = {
           cardTitle: "Who I am",
           studiesSuffix: "· studies",
           yearsCaption: "years building and sustaining technology",
-          levelValue: "UTC−3",
-          levelCaption: "4–6h direct overlap with US & EU teams",
+          levelValue: "L3",
+          levelCaption: "corporate infrastructure support & operations",
           availabilityTitle: "Open to remote B2B / contractor roles",
-          availabilityMeta: "US · EU · BR (UTC−3) · hybrid or remote",
+          availabilityMeta: "Remote · B2B & Projects",
           ctaTitle: "Let's build something together?",
           ctaLink: "Get in touch →",
         },
@@ -211,12 +211,12 @@ export const profile = {
     pt: {
       headline:
         "AI Engineer & Full-Stack Developer | Python, TypeScript, Next.js, Flask & SQL | AI Agents (CLI/Copilot), AppSec (RBAC) & Cloud (LGPD/GDPR)",
-      location: "São Paulo, Brasil (UTC−3 · Remote BR/US/EU)",
+      location: "Remoto",
       shortBio:
         "AI Engineer e Desenvolvedor Full-Stack focado em aplicações web seguras (TypeScript, Next.js, Flask, PostgreSQL/SQLite), agentes via AI CLI (Copilot), visão computacional e AppSec/RBAC (LGPD & GDPR).",
       about: [
         "Atuo na interseção entre engenharia full-stack, IA aplicada (fluxos via AI CLI / Copilot), segurança de aplicações (AppSec) e infraestrutura. Construo aplicações web modulares e APIs REST em TypeScript, React 19, Next.js, Python, Flask, PostgreSQL e SQLite — pensadas para privacidade, auditabilidade e segurança por padrão.",
-        "Minha base em operações de TI corporativa e cibersegurança — MSP, Microsoft 365, Windows Server, Linux, Active Directory, Zabbix/Grafana, NOC/SOC e Disaster Recovery — traz visão real de produção. Base em São Paulo (UTC−3), com 4–6h de sobreposição direta com equipes nos EUA e Europa.",
+        "Minha base em operações de TI corporativa e cibersegurança — MSP, Microsoft 365, Windows Server, Linux, Active Directory, Zabbix/Grafana, NOC/SOC e Disaster Recovery — traz visão real de produção.",
       ],
       studies: [],
       stack: {
@@ -309,10 +309,10 @@ export const profile = {
           cardTitle: "Quem sou",
           studiesSuffix: "· estudos",
           yearsCaption: "anos construindo e sustentando tecnologia",
-          levelValue: "UTC−3",
-          levelCaption: "4–6h de overlap direto com EUA e Europa",
-          availabilityTitle: "Disponível para contratos B2B / PJ e remoto global",
-          availabilityMeta: "BR · US · EU (UTC−3) · híbrido ou remoto",
+          levelValue: "N3",
+          levelCaption: "suporte e sustentação de infraestrutura corporativa",
+          availabilityTitle: "Disponível para contratos B2B / PJ e remoto",
+          availabilityMeta: "Remoto · Projetos & Consultoria",
           ctaTitle: "Vamos construir algo juntos?",
           ctaLink: "Entrar em contato →",
         },
