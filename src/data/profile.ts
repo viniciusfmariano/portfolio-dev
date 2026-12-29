@@ -1,5 +1,5 @@
 // Fonte de dados do perfil. Texto base em ../../conteudo_portfolio.md
-// Nao colocar telefone, endereco, dados financeiros, senhas ou tokens aqui.
+// Nao colocar telefone, endereco, dados financeiros, senhas, nomes internos ou tokens aqui.
 
 import type { Locale } from "@/components/LanguageProvider";
 
@@ -88,54 +88,69 @@ export const profile = {
   localized: {
     en: {
       headline:
-        "Software Engineering & Applied AI | Python · Automation · AI Agents · Infrastructure & Security",
-      location: "São Paulo, Brazil",
+        "AI & Full-Stack Engineer | Python, TypeScript, Next.js, Flask & SQL | Agentic AI (CLI/Copilot), AppSec (RBAC) & Cloud (GDPR/LGPD)",
+      location: "São Paulo, Brazil (UTC−3 · Remote US/EU/BR)",
       shortBio:
-        "Software engineer focused on automation, data, and applied AI. I build internal tools with Python and SQL and orchestrate AI agents with governance, grounded in a solid infrastructure and security foundation.",
+        "AI & Full-Stack Engineer building secure web apps (TypeScript, Next.js, Flask, PostgreSQL/SQLite), CLI-driven AI agent workflows (Copilot), computer vision pipelines, and AppSec/RBAC architectures (GDPR & LGPD).",
       about: [
-        "I work at the intersection of software engineering, applied AI, and infrastructure. I build internal applications and automation with Python and SQL designed to operate with simplicity, privacy, and security by default.",
-        "My foundation comes from years of corporate IT operations — MSP, Microsoft 365, Windows Server and Linux, Active Directory, virtualization, and L3 support — giving me a production mindset where availability, security, and continuity matter as much as the code.",
+        "I work at the intersection of full-stack software engineering, applied AI (agentic CLI workflows), application security, and infrastructure. I build modular web apps and REST APIs with TypeScript, React 19, Next.js, Python, Flask, PostgreSQL, and SQLite — engineered for privacy, auditability, and security by default.",
+        "My background in corporate IT operations and cybersecurity — MSP, Microsoft 365, Windows Server, Linux, Active Directory, Zabbix/Grafana, NOC/SOC, and Disaster Recovery — gives me a production mindset across the entire stack. Based in São Paulo (UTC−3) with 4–6h direct overlap for US and European teams.",
       ],
       studies: [],
       stack: {
         core: [
+          "TypeScript",
+          "React 19",
+          "Next.js",
+          "Tailwind CSS",
           "Python",
-          "SQL",
+          "Flask",
+          "PostgreSQL",
+          "SQLite",
           "REST APIs",
-          "PowerShell",
-          "Bash",
+          "Docker",
           "Linux",
-          "Windows Server",
           "Git",
         ],
         ai: [
-          "LLMs",
-          "Agent Orchestration",
-          "Prompt Engineering",
-          "AI Governance",
+          "AI CLI Agents",
+          "Copilot",
+          "Prompt Caching & FinOps",
+          "PII Redaction",
+          "AI Governance (GDPR/LGPD)",
+          "OpenCV",
+          "FFmpeg",
         ],
-        learning: ["TypeScript", "React", "Next.js", "Tailwind CSS"],
+        learning: [
+          "RBAC & AppSec",
+          "PBKDF2 / scrypt / JWT",
+          "Zero-Leak Gateways",
+          "Origin CSRF & Rate-Limit",
+          "Windows Server",
+          "Zabbix / Grafana",
+          "AES-256 Backups",
+        ],
       },
       areas: [
         {
-          title: "Software Engineering",
+          title: "Full-Stack Web & APIs",
           description:
-            "Internal applications, APIs, and SQL databases built to run cleanly in production.",
+            "TypeScript, React 19, Next.js, Flask Blueprints, PostgreSQL/SQLite, DOM-safe UIs, bilingual EN/PT UX, and automated RBAC/E2E tests.",
         },
         {
-          title: "Applied AI & Agents",
+          title: "Agentic AI (CLI/Copilot)",
           description:
-            "Agent orchestration, prompt engineering, and AI governance.",
+            "Multi-agent orchestration via AI CLI, prompt-cache FinOps, automated PII/secret redaction, and GDPR/LGPD human-in-the-loop governance.",
         },
         {
-          title: "Automation & Data",
+          title: "Computer Vision & Data",
           description:
-            "Python, PowerShell, and Bash workflows with structured data processing.",
+            "Python automation with OpenCV, Pillow, NumPy, and FFmpeg (face-free cropping, anti-AI watermarking) plus SHA-256 deduplicated ingestion.",
         },
         {
-          title: "Infrastructure & Security",
+          title: "AppSec, Cloud & Infra",
           description:
-            "MSP operations, servers, networking, VPN, backup, and data protection compliance (LGPD).",
+            "Granular RBAC, scrypt/PBKDF2, JWT, zero-leak gateways, Docker, zero-trust segmentation, AES-256 offsite backups, MSP & Disaster Recovery.",
         },
       ],
       ui: {
@@ -149,10 +164,10 @@ export const profile = {
         },
         hero: {
           prefix: "I build",
-          highlight1: "software",
+          highlight1: "secure apps",
           middle: "and",
           highlight2: "AI agents",
-          suffix: "that solve real problems.",
+          suffix: "ready for production.",
           ctaProjects: "View projects",
           ctaContact: "Get in touch",
           scrollLabel: "Scroll down",
@@ -168,14 +183,14 @@ export const profile = {
         },
         about: {
           eyebrow: "About",
-          heading: "Code and infrastructure in the same place",
+          heading: "Full-stack code, AppSec, and infrastructure together",
           cardTitle: "Who I am",
           studiesSuffix: "· studies",
           yearsCaption: "years building and sustaining technology",
-          levelValue: "L3",
-          levelCaption: "corporate infrastructure support & operations",
-          availabilityTitle: "Available for projects",
-          availabilityMeta: "São Paulo, Brazil (UTC−3) · hybrid or remote",
+          levelValue: "UTC−3",
+          levelCaption: "4–6h direct overlap with US & EU teams",
+          availabilityTitle: "Open to remote B2B / contractor roles",
+          availabilityMeta: "US · EU · BR (UTC−3) · hybrid or remote",
           ctaTitle: "Let's build something together?",
           ctaLink: "Get in touch →",
         },
@@ -184,7 +199,7 @@ export const profile = {
         },
         contact: {
           eyebrow: "Contact",
-          heading: "Have a project in mind?",
+          heading: "Have a project or role in mind?",
           copyEmail: "Copy email",
           copied: "Copied!",
         },
@@ -195,54 +210,69 @@ export const profile = {
     },
     pt: {
       headline:
-        "Engenharia de Software & IA | Python · Automação · Agentes de IA · Infraestrutura & Segurança",
-      location: "São Paulo, Brasil",
+        "AI Engineer & Full-Stack Developer | Python, TypeScript, Next.js, Flask & SQL | AI Agents (CLI/Copilot), AppSec (RBAC) & Cloud (LGPD/GDPR)",
+      location: "São Paulo, Brasil (UTC−3 · Remote BR/US/EU)",
       shortBio:
-        "Engenheiro de software focado em automação, dados e IA aplicada. Construo ferramentas internas em Python e SQL e oriento agentes de IA com governança, sobre uma base sólida de infraestrutura e segurança.",
+        "AI Engineer e Desenvolvedor Full-Stack focado em aplicações web seguras (TypeScript, Next.js, Flask, PostgreSQL/SQLite), agentes via AI CLI (Copilot), visão computacional e AppSec/RBAC (LGPD & GDPR).",
       about: [
-        "Trabalho na interseção entre engenharia de software, IA aplicada e infraestrutura. Desenvolvo aplicações internas e automações em Python e SQL pensadas para operar com simplicidade, privacidade e segurança por padrão.",
-        "Minha base vem de anos de sustentação de TI corporativa — MSP, Microsoft 365, Windows Server e Linux, Active Directory, virtualização e suporte N3 — o que me dá visão de produção: disponibilidade, segurança e continuidade importam tanto quanto o código.",
+        "Atuo na interseção entre engenharia full-stack, IA aplicada (fluxos via AI CLI / Copilot), segurança de aplicações (AppSec) e infraestrutura. Construo aplicações web modulares e APIs REST em TypeScript, React 19, Next.js, Python, Flask, PostgreSQL e SQLite — pensadas para privacidade, auditabilidade e segurança por padrão.",
+        "Minha base em operações de TI corporativa e cibersegurança — MSP, Microsoft 365, Windows Server, Linux, Active Directory, Zabbix/Grafana, NOC/SOC e Disaster Recovery — traz visão real de produção. Base em São Paulo (UTC−3), com 4–6h de sobreposição direta com equipes nos EUA e Europa.",
       ],
       studies: [],
       stack: {
         core: [
+          "TypeScript",
+          "React 19",
+          "Next.js",
+          "Tailwind CSS",
           "Python",
-          "SQL",
+          "Flask",
+          "PostgreSQL",
+          "SQLite",
           "APIs REST",
-          "PowerShell",
-          "Bash",
+          "Docker",
           "Linux",
-          "Windows Server",
           "Git",
         ],
         ai: [
-          "LLMs",
-          "Orquestração de agentes",
-          "Engenharia de prompt",
-          "Governança de IA",
+          "Agentes via AI CLI",
+          "Copilot",
+          "Prompt Caching & FinOps",
+          "Redação PII",
+          "Governança IA (LGPD/GDPR)",
+          "OpenCV",
+          "FFmpeg",
         ],
-        learning: ["TypeScript", "React", "Next.js", "Tailwind CSS"],
+        learning: [
+          "RBAC & AppSec",
+          "PBKDF2 / scrypt / JWT",
+          "Gateways Zero-Leak",
+          "CSRF Origin & Rate-Limit",
+          "Windows Server",
+          "Zabbix / Grafana",
+          "Backup AES-256",
+        ],
       },
       areas: [
         {
-          title: "Engenharia de Software",
+          title: "Full-Stack Web & APIs",
           description:
-            "Aplicações internas, APIs e bancos SQL pensados para operar com simplicidade.",
+            "TypeScript, React 19, Next.js, Flask Blueprints, PostgreSQL/SQLite, UIs DOM-safe, interfaces EN/PT e testes automatizados RBAC/E2E.",
         },
         {
-          title: "IA Aplicada & Agentes",
+          title: "IA Aplicada (CLI/Copilot)",
           description:
-            "Orquestração de agentes, engenharia de prompt e governança de IA.",
+            "Orquestração multiagente via AI CLI, FinOps/prompt caching, redação automatizada de PII/segredos e governança LGPD & GDPR.",
         },
         {
-          title: "Automação & Dados",
+          title: "Visão Computacional & Dados",
           description:
-            "Rotinas em Python, PowerShell e Bash e tratamento estruturado de dados.",
+            "Pipelines Python com OpenCV, Pillow, NumPy e FFmpeg (recorte sem rosto, marca d'água anti-IA) e ingestão com deduplicação SHA-256.",
         },
         {
-          title: "Infraestrutura & Segurança",
+          title: "AppSec, Cloud & Infra",
           description:
-            "MSP, servidores, redes, VPN, backup e conformidade com a LGPD.",
+            "RBAC granular, scrypt/PBKDF2, JWT, gateways zero-leak, Docker, segmentação zero-trust, backups AES-256, MSP e Disaster Recovery.",
         },
       ],
       ui: {
@@ -256,10 +286,10 @@ export const profile = {
         },
         hero: {
           prefix: "Construo",
-          highlight1: "software",
+          highlight1: "apps seguros",
           middle: "e",
           highlight2: "agentes de IA",
-          suffix: "que resolvem problemas reais.",
+          suffix: "prontos para produção.",
           ctaProjects: "Ver projetos",
           ctaContact: "Falar comigo",
           scrollLabel: "Rolar para baixo",
@@ -275,14 +305,14 @@ export const profile = {
         },
         about: {
           eyebrow: "Sobre",
-          heading: "Código e infraestrutura no mesmo lugar",
+          heading: "Código full-stack, AppSec e infraestrutura no mesmo lugar",
           cardTitle: "Quem sou",
           studiesSuffix: "· estudos",
           yearsCaption: "anos construindo e sustentando tecnologia",
-          levelValue: "N3",
-          levelCaption: "suporte e sustentação de infraestrutura corporativa",
-          availabilityTitle: "Disponível para projetos",
-          availabilityMeta: "São Paulo, Brasil (UTC−3) · híbrido ou remoto",
+          levelValue: "UTC−3",
+          levelCaption: "4–6h de overlap direto com EUA e Europa",
+          availabilityTitle: "Disponível para contratos B2B / PJ e remoto global",
+          availabilityMeta: "BR · US · EU (UTC−3) · híbrido ou remoto",
           ctaTitle: "Vamos construir algo juntos?",
           ctaLink: "Entrar em contato →",
         },
@@ -291,7 +321,7 @@ export const profile = {
         },
         contact: {
           eyebrow: "Contato",
-          heading: "Tem um projeto em mente?",
+          heading: "Tem um projeto ou vaga em mente?",
           copyEmail: "Copiar e-mail",
           copied: "Copiado!",
         },
